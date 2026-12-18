@@ -1,0 +1,19 @@
+# ===== Python =====
+# ambiente virtual: cada um cria o seu com "python -m venv .venv"
+.venv/
+__pycache__/
+*.pyc
+
+# banco SQLite: é recriado sozinho (já com as 16 salas) na primeira execução
+API/database/
+
+# ===== Fora da entrega do MVP (material de estudo e rascunhos) =====
+lessons/
+reference/
+learning-records/
+assets/
+docs/
+NOTES.md
+MISSION.md
+RESOURCES.md
+.claude/
